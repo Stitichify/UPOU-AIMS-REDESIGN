@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Icons">
+<g id="Ellipse 65">
+<circle cx="11" cy="11" r="7" stroke-width="2" stroke="#F8FAFD"/>
+<circle cx="11" cy="11" r="7" stroke-width="2" stroke="black" stroke-opacity="0.2"/>
+</g>
+<g id="Vector 109">
+<use xlink:href="#stroke0_0_574" stroke="#F8FAFD"/>
+<use xlink:href="#stroke0_0_574" stroke="black" stroke-opacity="0.2"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_574" d="M20 20L17 17" stroke-width="2" stroke-linecap="round"/>
+</defs>
+</svg>

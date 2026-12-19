@@ -1,0 +1,31 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Icons">
+<g id="Vector">
+<use xlink:href="#stroke0_0_415" stroke="#F8FAFD"/>
+<use xlink:href="#stroke0_0_415" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_2">
+<use xlink:href="#stroke1_0_415" stroke="#F8FAFD"/>
+<use xlink:href="#stroke1_0_415" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_3">
+<use xlink:href="#stroke2_0_415" stroke="#F8FAFD"/>
+<use xlink:href="#stroke2_0_415" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_4">
+<use xlink:href="#stroke3_0_415" stroke="#F8FAFD"/>
+<use xlink:href="#stroke3_0_415" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_5">
+<use xlink:href="#stroke4_0_415" stroke="#F8FAFD"/>
+<use xlink:href="#stroke4_0_415" stroke="black" stroke-opacity="0.8"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_415" d="M19.8333 4.66667C19.8333 5.311 19.311 5.83333 18.6667 5.83333C18.0223 5.83333 17.5 5.311 17.5 4.66667C17.5 4.02233 18.0223 3.5 18.6667 3.5C19.311 3.5 19.8333 4.02233 19.8333 4.66667Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke1_0_415" d="M21 22.1667L22.1667 14L15.1667 15.1667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke2_0_415" d="M5.83333 9.33333L9.33333 5.83333L15.75 9.33333L12.9967 13.4167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke3_0_415" d="M4.94667 16.9167C4.61748 17.9936 4.60703 19.1427 4.91658 20.2255C5.22614 21.3082 5.84246 22.2781 6.69115 23.0183C7.53985 23.7584 8.58463 24.2371 9.69939 24.3965C10.8141 24.5559 11.9512 24.3893 12.9733 23.9167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke4_0_415" d="M16.0533 20.4167C16.3825 19.3398 16.393 18.1906 16.0834 17.1079C15.7739 16.0252 15.1575 15.0552 14.3088 14.3151C13.4602 13.5749 12.4154 13.0962 11.3006 12.9368C10.1859 12.7774 9.04879 12.9441 8.02667 13.4167" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+</svg>

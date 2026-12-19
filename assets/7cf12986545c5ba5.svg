@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Icons">
+<g id="Vector">
+<use xlink:href="#stroke0_0_483" stroke="#F8FAFD"/>
+<use xlink:href="#stroke0_0_483" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_2">
+<use xlink:href="#stroke1_0_483" stroke="#F8FAFD"/>
+<use xlink:href="#stroke1_0_483" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_3">
+<use xlink:href="#stroke2_0_483" stroke="#F8FAFD"/>
+<use xlink:href="#stroke2_0_483" stroke="black" stroke-opacity="0.8"/>
+</g>
+<g id="Vector_4">
+<use xlink:href="#stroke3_0_483" stroke="#F8FAFD"/>
+<use xlink:href="#stroke3_0_483" stroke="black" stroke-opacity="0.8"/>
+</g>
+</g>
+<defs>
+<path id="stroke0_0_483" d="M16 21V19C16 17.9391 15.5786 16.9217 14.8284 16.1716C14.0783 15.4214 13.0609 15 12 15H6C4.93913 15 3.92172 15.4214 3.17157 16.1716C2.42143 16.9217 2 17.9391 2 19V21" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke1_0_483" d="M13 7C13 9.20914 11.2091 11 9 11C6.79086 11 5 9.20914 5 7C5 4.79086 6.79086 3 9 3C11.2091 3 13 4.79086 13 7Z" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke2_0_483" d="M19 8V14" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="stroke3_0_483" d="M22 11H16" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+</svg>
